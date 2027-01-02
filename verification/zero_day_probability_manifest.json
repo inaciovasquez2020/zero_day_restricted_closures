@@ -1,0 +1,152 @@
+[
+  {
+    "module": "ZeroDayBoundedPast",
+    "sha256": "c6167bce93b50d16a54ab0ae2d8abbfe8cbcfc138b4e7436b65caee38ca27720",
+    "theorems": [
+      "ZeroDayBoundedPast.chain_length_le_rank",
+      "ZeroDayBoundedPast.bounded_has_max",
+      "ZeroDayBoundedPast.rank_iff_bounded_past",
+      "ZeroDayBoundedPast.exists_minimal_of_rank",
+      "ZeroDayBoundedPast.unique_first_of_bounded_past",
+      "ZeroDayBoundedPast.integer_arbitrarily_long_past",
+      "ZeroDayBoundedPast.integer_past_not_bounded",
+      "ZeroDayBoundedPast.integer_no_first_state",
+      "ZeroDayBoundedPast.natural_past_bounded",
+      "ZeroDayBoundedPast.natural_zero_first"
+    ]
+  },
+  {
+    "module": "ZeroDayFiniteRecords",
+    "sha256": "0e7b24d5e9d3b4dfab86e7394dafd3be121e7eaddc995c39d8080f39d8052d28",
+    "theorems": [
+      "ZeroDayFiniteRecords.bitWeight_le_one",
+      "ZeroDayFiniteRecords.bitWeight_mono",
+      "ZeroDayFiniteRecords.tally_le_capacity",
+      "ZeroDayFiniteRecords.tally_mono",
+      "ZeroDayFiniteRecords.tally_strict",
+      "ZeroDayFiniteRecords.permanent_records_rank",
+      "ZeroDayFiniteRecords.finite_records_chain_bound",
+      "ZeroDayFiniteRecords.finite_records_unique_origin",
+      "ZeroDayFiniteRecords.parity_flips",
+      "ZeroDayFiniteRecords.parity_changes",
+      "ZeroDayFiniteRecords.one_bit_memory_counterexample",
+      "ZeroDayFiniteRecords.prefix_records_growth",
+      "ZeroDayFiniteRecords.one_slot_growth_nonvacuous"
+    ]
+  },
+  {
+    "module": "ZeroDayCausalOrigin",
+    "sha256": "085db146d39f7645cd8aeb0e45e74f997a49dc7abd7cfff914d51121a9ba756f",
+    "theorems": [
+      "ZeroDayCausalOrigin.ancestorRecord_true_iff",
+      "ZeroDayCausalOrigin.finite_ancestry_bounded",
+      "ZeroDayCausalOrigin.minimal_below_of_bounded_past",
+      "ZeroDayCausalOrigin.first_is_minimal",
+      "ZeroDayCausalOrigin.unique_minimal_iff_first",
+      "ZeroDayCausalOrigin.finite_ancestry_origin_iff",
+      "ZeroDayCausalOrigin.sequential_growth_origin_iff",
+      "ZeroDayCausalOrigin.sequential_growth_empty_birth_no_origin",
+      "ZeroDayCausalOrigin.occupied_origin_iff_exclusion",
+      "ZeroDayCausalOrigin.occupied_origins_disjoint",
+      "ZeroDayCausalOrigin.finite_ancestry_fork_counterexample",
+      "ZeroDayCausalOrigin.quadratic_denominator_positive",
+      "ZeroDayCausalOrigin.quadratic_product_identity"
+    ]
+  },
+  {
+    "module": "ZeroDayQuadraticLimit",
+    "sha256": "540d37af22d21c00172186ad145bb4e008fb195e38011e21d4e1613185fa3950",
+    "theorems": [
+      "ZeroDayQuadraticLimit.denominator_positive",
+      "ZeroDayQuadraticLimit.exact_product_ratio",
+      "ZeroDayQuadraticLimit.exact_error_identity",
+      "ZeroDayQuadraticLimit.strictly_above_half",
+      "ZeroDayQuadraticLimit.strictly_below_one",
+      "ZeroDayQuadraticLimit.reciprocal_convergence_certificate"
+    ]
+  },
+  {
+    "module": "ZeroDayOriginEvents",
+    "sha256": "1d6d4d7d11df6d0b5092f8e5b2aaff707514e04f5ade80db8e08a7e95bc82a7b",
+    "theorems": [
+      "ZeroDayOriginEvents.prefix_zero",
+      "ZeroDayOriginEvents.prefix_antitone",
+      "ZeroDayOriginEvents.prefix_successor_iff",
+      "ZeroDayOriginEvents.all_prefixes_iff",
+      "ZeroDayOriginEvents.all_prefixes_iff_first",
+      "ZeroDayOriginEvents.first_state_zero",
+      "ZeroDayOriginEvents.all_prefixes_iff_unique_origin",
+      "ZeroDayOriginEvents.empty_birth_excludes_prefix",
+      "ZeroDayOriginEvents.natural_prefix_nonvacuous",
+      "ZeroDayOriginEvents.empty_relation_prefix_failure"
+    ]
+  },
+  {
+    "module": "ZeroDayExplicitModel",
+    "sha256": "fe8f3905a53f144652913e808646137097c9d70b909df39ef0bcf80e0bfdb615",
+    "theorems": [
+      "ZeroDayExplicitModel.history_birth_order",
+      "ZeroDayExplicitModel.history_transitive",
+      "ZeroDayExplicitModel.no_failure_prefix",
+      "ZeroDayExplicitModel.designated_empty_birth",
+      "ZeroDayExplicitModel.failure_prefix_iff",
+      "ZeroDayExplicitModel.explicit_origin_iff",
+      "ZeroDayExplicitModel.mass_den_positive",
+      "ZeroDayExplicitModel.mass_survival_normalization",
+      "ZeroDayExplicitModel.mass_increment_identity",
+      "ZeroDayExplicitModel.mass_below_half",
+      "ZeroDayExplicitModel.mass_half_error",
+      "ZeroDayExplicitModel.mass_convergence_certificate"
+    ]
+  },
+  {
+    "module": "ZeroDayMeasureBridge",
+    "sha256": "280c3ef0c330817d3ca9960458c17e3cc07d47802a7b1fdec1eff9f455d3db33",
+    "theorems": [
+      "ZeroDayMeasureBridge.origin_event_singleton",
+      "ZeroDayMeasureBridge.origin_event_measurable",
+      "ZeroDayMeasureBridge.origin_measure_reduction",
+      "ZeroDayMeasureBridge.origin_probability_half"
+    ]
+  },
+  {
+    "module": "ZeroDayAtomicWeights",
+    "sha256": "96e69ef023a9ef166a3e418fac76f5ddc98b397ccadfead77ade9407abe2eaab",
+    "theorems": [
+      "ZeroDayAtomicWeights.failure_weight_nonnegative",
+      "ZeroDayAtomicWeights.failure_weight_positive",
+      "ZeroDayAtomicWeights.failure_weight_telescopes",
+      "ZeroDayAtomicWeights.finite_failure_mass",
+      "ZeroDayAtomicWeights.shifted_denominator_diverges",
+      "ZeroDayAtomicWeights.reciprocal_tail_vanishes",
+      "ZeroDayAtomicWeights.failure_mass_hasSum",
+      "ZeroDayAtomicWeights.failure_mass_summable",
+      "ZeroDayAtomicWeights.failure_mass_tsum",
+      "ZeroDayAtomicWeights.atomic_failure_mass_tsum",
+      "ZeroDayAtomicWeights.atomic_total_mass"
+    ]
+  },
+  {
+    "module": "ZeroDayOriginWeightRepair",
+    "sha256": "6dcb05b01968a9602969cb111a41984c64af01c12228d978c8d8f8b7e8cca10a",
+    "theorems": [
+      "ZeroDayOriginWeightRepair.origin_weight_half"
+    ]
+  },
+  {
+    "module": "ZeroDayProbabilityMeasure",
+    "sha256": "1740ed75caea74b98cd2cb62f25c7636b8b35b0b943d9aea4649ab2c8937bc19",
+    "theorems": [
+      "ZeroDayProbabilityMeasure.origin_weight_half",
+      "ZeroDayProbabilityMeasure.failure_measure_univ",
+      "ZeroDayProbabilityMeasure.failure_measure_origin_zero",
+      "ZeroDayProbabilityMeasure.all_failures_univ",
+      "ZeroDayProbabilityMeasure.all_failures_origin_zero",
+      "ZeroDayProbabilityMeasure.model_measure_univ",
+      "ZeroDayProbabilityMeasure.model_measure_origin_singleton",
+      "ZeroDayProbabilityMeasure.model_is_probability",
+      "ZeroDayProbabilityMeasure.exact_origin_probability",
+      "ZeroDayProbabilityMeasure.exact_unique_origin_probability"
+    ]
+  }
+]
